@@ -1,0 +1,5 @@
+lockfile: true
+sharedWorkspaceLockfile: false
+
+packages:
+  - "packages/*"
